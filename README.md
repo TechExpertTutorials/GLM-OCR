@@ -73,3 +73,7 @@ GLM-OCR_demo/
         ├── client.py   # Ollama native + OpenAI-compatible API client
         └── cli.py      # CLI entry point
 ```
+
+
+https://github.com/TechExpertTutorials/GLM-OCR
+
